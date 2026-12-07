@@ -1,0 +1,14 @@
+.git
+.venv
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+*.pdf
+.env
+.env.*
+app.db
+*.db
+data/uploads
+frontend/node_modules
+frontend/dist
+frontend/.tsupgrader

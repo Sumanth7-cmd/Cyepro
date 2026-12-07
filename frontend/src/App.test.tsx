@@ -4,8 +4,8 @@ import '@testing-library/jest-dom'
 import { expect, test } from 'vitest'
 import App from './App'
 
-test('renders authentication entry', () => {
+test('redirects an unauthenticated dashboard visit to sign in', () => {
   localStorage.clear()
-  render(<MemoryRouter><App /></MemoryRouter>)
+  render(<MemoryRouter initialEntries={['/dashboard']}><App /></MemoryRouter>)
   expect(screen.getByText(/sign in to your account/i)).toBeInTheDocument()
 })
