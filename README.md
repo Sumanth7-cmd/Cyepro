@@ -159,4 +159,4 @@ The backend tests use generated synthetic PDFs and isolated SQLite databases; th
 - Source cards are tied to retrieved database chunks. Model-written citation text is not separately parsed or verified.
 - Browser-based end-to-end and visual review were not completed; frontend checks cover tests, type checking, production build, and HTTP response only.
 - No screenshot image is included in the repository.
-- A prior local commit contained development-only Compose credentials. The release history is being sanitized before publication; rotate the database password and JWT secret if those defaults were ever used in a shared or deployed environment.
+- The release history was rewritten to remove prior development-only Compose credentials and a hard-coded JWT fallback. Rotate the database password and invalidate/reissue JWTs if those defaults were ever used in a shared or deployed environment.

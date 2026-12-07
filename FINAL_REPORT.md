@@ -49,11 +49,14 @@ The existing Hyundai Automotive AI Assistant was polished and tested without rep
 
 ## GitHub preparation
 
-- Current branch: `master`; latest commit: `1cb67bb` (`Build Hyundai automotive AI assistant`).
-- No Git remote is configured, and no push was performed.
-- Current publishable files passed a local scan for common API-token, private-key, GitHub-token, and AWS-key patterns. `.env.example` contains placeholders; ignored environment files and PDF data are not included in the publishable file list.
-- **History caveat:** a prior local commit contained development-only database and JWT defaults. Those values are being removed from every commit before publication. Rotate the database password and invalidate/reissue JWTs if the defaults were ever used in a shared or deployed environment.
-- Review the complete changed-file list and staged diff before committing. Do not push until the owner approves.
+- Published repository: [Sumanth7-cmd/Cyepro](https://github.com/Sumanth7-cmd/Cyepro), public, branch `main`.
+- Release commit message: `Prepare Hyundai Automotive AI Assistant for Cyepro submission`; the remote commit SHA was independently verified after push.
+- The 26 project changes were published; the project tree contains 31 tracked paths.
+- The original local history was rewritten across all refs. The old database/JWT defaults and hard-coded JWT fallback are absent from the published history.
+- A local scan of the current files and all reachable commits, followed by an independent clone scan, found no targeted API-key, private-key, database-credential, private PDF, local database, or generated dependency/build patterns. `.env.example` contains placeholders only.
+- No local `.env`, private PDF, database file, or build/dependency directory was published.
+- **Rotation caveat:** there is no evidence the old development defaults were used outside local development. If they were ever used in a shared or deployed environment, rotate the database password and invalidate/reissue JWTs.
+- No force-push or remote-history overwrite was used.
 
 ## Deployment status
 

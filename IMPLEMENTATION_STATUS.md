@@ -23,6 +23,6 @@ Status: final QA pass. For test details and release caveats, see [FINAL_REPORT.m
 
 - `.env.example` contains placeholders and is intended for copying to a local `.env`.
 - `.gitignore` and `.dockerignore` exclude local credentials, runtime data, and private PDF uploads.
-- A local high-confidence secret-pattern scan found no common API keys, private keys, GitHub tokens, or AWS keys in current non-ignored files.
-- A prior local commit contained development-only database/JWT defaults; the history is being sanitized before publication. Rotate credentials if those defaults were ever used outside local development.
-- Current branch is `master`, latest commit is `1cb67bb`, and no Git remote is configured. No push has been performed.
+- Current files and rewritten reachable history passed targeted secret-pattern scans; an independent clone confirmed the published branch is clean and contains no PDFs or local database/env files.
+- The prior development-only database/JWT defaults and hard-coded JWT fallback were removed from rewritten history. Rotate credentials and invalidate JWTs if the defaults were ever used outside local development.
+- Published to `https://github.com/Sumanth7-cmd/Cyepro` on branch `main`; remote commit SHA was verified against local `HEAD`. No force-push was used.
